@@ -2,6 +2,18 @@
 
 An example implementation of the [Swiss Ephemeris](https://github.com/aloistr/swisseph) library in JavaScript and TypeScript for astronomical calculations.
 
+> [!WARNING]
+> **This project is no longer the recommended starting point.** It was built when Swiss Ephemeris was the only practical way to get precise planetary positions in JavaScript. That is no longer the case.
+>
+> For new projects, consider [Alfonsina](https://github.com/marcmarine/alfonsina), an MIT-licensed library for astrological charts that runs on native JavaScript ephemeris engines:
+>
+> - **Permissive licensing:** Alfonsina (MIT) and its engines (MIT / Apache-2.0) avoid the AGPL-3.0 obligations of Swiss Ephemeris, which require you to publish the source of any network service that uses it, unless you buy a commercial license.
+> - **No native modules:** runs unchanged in Node.js, Bun, browsers and workers.
+> - **Precision:** up to JPL DE440 level.
+> - **Designed for humans and AI agents:** plain string inputs, results as JSON-serializable data, and typed errors and warnings with stable codes and messages.
+>
+> Swiss Ephemeris remains the reference when you need asteroids, fixed stars or other specialized features. This repository stays available as an example of how to use it.
+
 ## Description
 
 This project demonstrates how to integrate and use the Swiss Ephemeris library through a JavaScript API using modern tools.
